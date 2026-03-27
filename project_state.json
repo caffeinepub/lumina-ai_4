@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "A website project that will be created based on the user's location",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Abstract world map illustration with geometric continents in terracotta and sage green tones (hero-map.dim_1200x400.png)\n- Location pin icon in a minimalist style with earth tone colors (location-pin.dim_64x64.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-frontend-interface-that-detects-and-displays-the-user-s-current-geographic-location-city-country-coordinates",
+      "title": "Create a frontend interface that detects and displays the user's current geographic location (city, country, coordinates)",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-a-list-of-previously-saved-location-entries-on-the-frontend",
+      "title": "Display a list of previously saved location entries on the frontend",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-modern-clean-visual-theme-with-warm-earth-tones-terracotta-sage-green-sandy-beige-and-clear-typography-that-evokes-a-sense-of-place-and-geography",
+      "title": "Design a modern, clean visual theme with warm earth tones (terracotta, sage green, sandy beige) and clear typography that evokes a sense of place and geography",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a website from location",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Implement backend storage to save location data entries with timestamps",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Location Site",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

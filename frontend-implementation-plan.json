@@ -1,0 +1,90 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Location-Based Website - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a frontend interface that detects and displays the user's current geographic location (city, country, coordinates)",
+      "acceptanceCriteria": [
+        "User can view their detected location information on the page",
+        "Location data includes city, country, and coordinates when available",
+        "Interface handles cases where location cannot be determined"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useGeolocation.ts",
+          "operation": "create",
+          "description": "Create a React hook that uses the browser Geolocation API to detect the user's current coordinates and reverse geocode them to city and country using a public geocoding service."
+        },
+        {
+          "path": "frontend/src/components/LocationDetector.tsx",
+          "operation": "create",
+          "description": "Create a component that uses the useGeolocation hook to display the user's current location with coordinates, city, and country. Handle loading, error, and permission-denied states with appropriate UI feedback."
+        },
+        {
+          "path": "frontend/src/components/LocationDisplay.tsx",
+          "operation": "create",
+          "description": "Create a presentational component that renders location data (city, country, coordinates) in a clean card layout. Include the location-pin.dim_64x64.png icon from frontend/public/assets/generated/location-pin.dim_64x64.png."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Display a list of previously saved location entries on the frontend",
+      "acceptanceCriteria": [
+        "Users can view all saved location entries",
+        "Each entry shows location details and timestamp",
+        "List updates automatically when new locations are added"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useLocationEntries.ts",
+          "operation": "create",
+          "description": "Create a React hook that fetches all location entries from the backend using getAllLocations() and provides methods to add new locations via addLocation(). Handle loading and error states."
+        },
+        {
+          "path": "frontend/src/components/LocationList.tsx",
+          "operation": "create",
+          "description": "Create a component that displays all saved location entries retrieved via the useLocationEntries hook. Each entry shows coordinates, description (city/country), and formatted timestamp. Auto-refresh when new entries are added."
+        },
+        {
+          "path": "frontend/src/components/SaveLocationButton.tsx",
+          "operation": "create",
+          "description": "Create a button component that saves the current detected location to the backend by calling addLocation() with coordinates, timestamp, and description. Provide user feedback on save success or failure."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Design a modern, clean visual theme with warm earth tones (terracotta, sage green, sandy beige) and clear typography that evokes a sense of place and geography",
+      "acceptanceCriteria": [
+        "Color scheme uses warm, earthy tones consistently throughout the interface",
+        "Typography is clear and readable with appropriate hierarchy",
+        "Layout feels cohesive and geography-themed"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind theme with custom color palette including terracotta (#E07A5F), sage green (#81B29A), sandy beige (#F4F1DE), and complementary shades. Configure typography with appropriate font families and sizes for clear hierarchy."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Apply global styles using the custom earth tone color palette. Set default body background to sandy beige, configure base text colors, and establish consistent spacing and typography rules that evoke geography and place."
+        },
+        {
+          "path": "frontend/src/components/PageLayout.tsx",
+          "operation": "create",
+          "description": "Create a layout component that includes a header with the hero-map.dim_1200x400.png banner image from frontend/public/assets/generated/hero-map.dim_1200x400.png, applies the earth tone theme, and provides a consistent container for page content with appropriate padding and max-width."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update the main App component to use PageLayout and compose LocationDetector, SaveLocationButton, and LocationList components into a cohesive single-page interface with clear visual hierarchy."
+        }
+      ]
+    }
+  ]
+}

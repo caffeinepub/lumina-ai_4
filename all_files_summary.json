@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Motoko actor that manages location entries with CRUD operations (add, get, update, delete, getAll) using an in-memory Map and auto-incrementing IDs.",
+  "feature_evidence.json": "Feature evidence report documenting three implemented features: location detection/display, saved location list, and earth-tone visual theme with associated files and test IDs.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend source files describing components, hooks, and configuration for location detection, display, and management.",
+  "frontend/index.css": "Tailwind CSS base layer defining OKLCH color variables for light and dark themes with warm earth tones and custom styling for borders and backgrounds.",
+  "frontend/index.html": "HTML entry point with root div and module script reference to main.tsx for the Location Site application.",
+  "frontend/src/App.tsx": "Main React app component composing LocationDetector, SaveLocationButton, and LocationList within PageLayout, wrapped with ThemeProvider and Toaster.",
+  "frontend/src/components/LocationDetector.tsx": "Component using useGeolocation hook to detect and display user location with loading, error, permission-denied, and success states.",
+  "frontend/src/components/LocationDisplay.tsx": "Presentational card component displaying location data (coordinates, city, country) with icons and styled layout.",
+  "frontend/src/components/LocationList.tsx": "Component fetching and displaying all saved locations from backend in a scrollable list sorted by timestamp with loading and error states.",
+  "frontend/src/components/PageLayout.tsx": "Layout wrapper providing header with hero map image, main content container, and footer with attribution links.",
+  "frontend/src/components/SaveLocationButton.tsx": "Button component that saves current geolocation to backend using mutation hook with loading states and toast notifications.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages an authenticated or anonymous actor for backend communication, using Internet Identity and React Query with automatic invalidation of dependent queries when identity changes.",
+  "frontend/src/hooks/useGeolocation.ts": "React hook that retrieves user's geolocation coordinates via browser API and performs reverse geocoding using OpenStreetMap's Nominatim service to get city and country information.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login state, identity persistence, and delegation validation with configurable AuthClient options.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching all location entries and adding new location entries to the backend, with automatic cache invalidation on mutations.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a warm earth-tone color palette (terracotta, sage green, sandy beige) for both light and dark modes.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query client and Internet Identity provider, then renders the root App component.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the default theme with custom colors using OKLCH color space, custom fonts (Inter, Outfit), animations, and design tokens for the earth-tone UI system.",
+  "project_state.json": "Project metadata tracking implemented features (location detection, saved entries display, earth-tone design) and pending features (backend storage implementation), with image requirements for map illustrations and location icons."
+}

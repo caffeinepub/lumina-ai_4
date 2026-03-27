@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        /* Sandy beige background */
+        --background: 0.95 0.03 75;
+        --foreground: 0.25 0.02 45;
+        /* Terracotta primary */
+        --primary: 0.62 0.15 35;
+        --primary-foreground: 0.98 0.01 75;
+        /* Sage green secondary */
+        --secondary: 0.72 0.08 150;
+        --secondary-foreground: 0.98 0.01 75;
+        /* Muted sandy tones */
+        --muted: 0.88 0.02 75;
+        --muted-foreground: 0.50 0.02 45;
+        /* Warm accent */
+        --accent: 0.78 0.12 65;
+        --accent-foreground: 0.25 0.02 45;
+        /* Card with slight warmth */
+        --card: 0.98 0.01 75;
+        --card-foreground: 0.25 0.02 45;
+        --popover: 0.98 0.01 75;
+        --popover-foreground: 0.25 0.02 45;
+        /* Borders and inputs */
+        --border: 0.85 0.02 75;
+        --input: 0.85 0.02 75;
+        --ring: 0.62 0.15 35;
+        /* Destructive red-orange */
+        --destructive: 0.55 0.22 25;
+        --destructive-foreground: 0.98 0.01 75;
+        /* Success green */
+        --success: 0.65 0.12 145;
+        --success-foreground: 0.98 0.01 75;
+    }
+
+    .dark {
+        /* Dark earth tones */
+        --background: 0.20 0.02 45;
+        --foreground: 0.95 0.02 75;
+        /* Lighter terracotta for dark mode */
+        --primary: 0.68 0.14 35;
+        --primary-foreground: 0.20 0.02 45;
+        /* Lighter sage for dark mode */
+        --secondary: 0.65 0.10 150;
+        --secondary-foreground: 0.20 0.02 45;
+        /* Dark muted */
+        --muted: 0.30 0.02 45;
+        --muted-foreground: 0.70 0.02 75;
+        /* Dark accent */
+        --accent: 0.40 0.05 65;
+        --accent-foreground: 0.95 0.02 75;
+        /* Dark cards */
+        --card: 0.25 0.02 45;
+        --card-foreground: 0.95 0.02 75;
+        --popover: 0.25 0.02 45;
+        --popover-foreground: 0.95 0.02 75;
+        /* Dark borders */
+        --border: 0.35 0.02 45;
+        --input: 0.35 0.02 45;
+        --ring: 0.68 0.14 35;
+        /* Destructive */
+        --destructive: 0.60 0.20 25;
+        --destructive-foreground: 0.95 0.02 75;
+        /* Success */
+        --success: 0.70 0.12 145;
+        --success-foreground: 0.20 0.02 45;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}
+

@@ -1,0 +1,12 @@
+{
+  "frontend/src/index.css": "Global styles with warm earth tone OKLCH color system (terracotta, sage green, sandy beige) for both light and dark modes, including custom animations.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom earth tone colors, display font family (Outfit), custom shadows, and fade-in animation.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching all saved locations and adding new location entries to the backend with automatic cache invalidation.",
+  "frontend/src/hooks/useGeolocation.ts": "Custom hook that uses browser Geolocation API to detect user coordinates and reverse geocodes them to city/country using OpenStreetMap Nominatim API.",
+  "frontend/src/components/PageLayout.tsx": "Main layout component with hero map banner, site header with location icon, main content container, and footer with attribution.",
+  "frontend/src/components/LocationDisplay.tsx": "Presentational component that displays current location data (coordinates, city, country) in a styled card with location pin icon.",
+  "frontend/src/components/LocationDetector.tsx": "Component that uses useGeolocation hook to detect and display user location with loading, error, and permission-denied states.",
+  "frontend/src/components/SaveLocationButton.tsx": "Button component that saves current detected location to backend with loading states and toast notifications for success/error feedback.",
+  "frontend/src/components/LocationList.tsx": "Component that displays all saved location entries from backend in a scrollable list with timestamps, coordinates, and descriptions sorted by most recent.",
+  "frontend/src/App.tsx": "Main application component that composes LocationDetector, SaveLocationButton, and LocationList within PageLayout, wrapped with ThemeProvider and Toaster for notifications."
+}

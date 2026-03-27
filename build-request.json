@@ -1,0 +1,91 @@
+{
+  "kind": "build_request",
+  "title": "Create location-based website",
+  "projectName": "Location Site",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a frontend interface that detects and displays the user's current geographic location (city, country, coordinates)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a website from location"
+        ]
+      },
+      "acceptanceCriteria": [
+        "User can view their detected location information on the page",
+        "Location data includes city, country, and coordinates when available",
+        "Interface handles cases where location cannot be determined"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement backend storage to save location data entries with timestamps",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a website from location"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend can store location records with timestamp",
+        "Each location entry includes coordinates, city, country, and creation time",
+        "Data persists across canister upgrades"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Display a list of previously saved location entries on the frontend",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a website from location"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can view all saved location entries",
+        "Each entry shows location details and timestamp",
+        "List updates automatically when new locations are added"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Design a modern, clean visual theme with warm earth tones (terracotta, sage green, sandy beige) and clear typography that evokes a sense of place and geography",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color scheme uses warm, earthy tones consistently throughout the interface",
+        "Typography is clear and readable with appropriate hierarchy",
+        "Layout feels cohesive and geography-themed"
+      ]
+    }
+  ],
+  "constraints": [],
+  "nonGoals": [
+    "Real-time GPS tracking or continuous location monitoring",
+    "Map visualization or interactive mapping features",
+    "Location sharing with other users",
+    "Geofencing or location-based notifications"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Abstract world map illustration with geometric continents in terracotta and sage green tones (hero-map.dim_1200x400.png)",
+      "Location pin icon in a minimalist style with earth tone colors (location-pin.dim_64x64.png)"
+    ],
+    "edits": []
+  }
+}
